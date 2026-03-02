@@ -1,0 +1,15 @@
+file 'sub_01.png'
+duration 3.32
+file 'sub_02.png'
+duration 8.41
+file 'sub_03.png'
+duration 7.09
+file 'sub_04.png'
+duration 6.11
+file 'sub_05.png'
+duration 4.11
+file 'sub_06.png'
+duration 3.96
+file 'sub_07.png'
+duration 3.72
+file 'sub_07.png'
